@@ -9,12 +9,12 @@
 /* Begin PBXBuildFile section */
 		650A7C548F543500DCB1A5DB /* Pods_TDAdsSDKDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DAD1269E7E520253F1F3C440 /* Pods_TDAdsSDKDemo.framework */; };
 		A10000000000000000000001 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* AppDelegate.m */; };
+		A1SCENE00000000000001 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B1SCENE00000000000001 /* SceneDelegate.m */; };
 		A10000000000000000000002 /* MainViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* MainViewController.m */; };
 		A10000000000000000000004 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000004 /* main.m */; };
 		A10000000000000000000020 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000020 /* UIKit.framework */; };
 		A10000000000000000000021 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000021 /* Foundation.framework */; };
 		A10000000000000000000022 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = B10000000000000000000022 /* libsqlite3.tbd */; };
-		A1ADGAINBUNDLE00000001 /* AdGainSDK.bundle in Resources */ = {isa = PBXBuildFile; fileRef = A1ADGAINBUNDLE00000002 /* AdGainSDK.bundle */; };
 		A1ADGAINLINK0000000001 /* AdGainSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1ADGAINXCFW0000000001 /* AdGainSDK.xcframework */; };
 		A1CHK000000000000000001 /* DemoIntegrationCheck.m in Sources */ = {isa = PBXBuildFile; fileRef = A1CHK000000000000000003 /* DemoIntegrationCheck.m */; };
 		A1FMT000000000000000001 /* FormatViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A1FMT000000000000000003 /* FormatViewController.m */; };
@@ -44,7 +44,6 @@
 		983ADAB89438F4434994AF4B /* Pods-TDAdsSDKDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TDAdsSDKDemo.debug.xcconfig"; path = "Target Support Files/Pods-TDAdsSDKDemo/Pods-TDAdsSDKDemo.debug.xcconfig"; sourceTree = "<group>"; };
 		9ACFBB35EB07500C610CB10B /* DemoPrivacy.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TDAdsSDKDemo/TDAdsSDKDemo/DemoPrivacy.m; sourceTree = SOURCE_ROOT; };
 		9C1A15C062B21BC9A7C088E5 /* DemoPrivacy.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TDAdsSDKDemo/TDAdsSDKDemo/DemoPrivacy.h; sourceTree = SOURCE_ROOT; };
-		A1ADGAINBUNDLE00000002 /* AdGainSDK.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = AdGainSDK.bundle; path = "ThirdParty/AdGainSDK-current/AdGainSDK.bundle"; sourceTree = SOURCE_ROOT; };
 		A1ADGAINXCFW0000000001 /* AdGainSDK.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AdGainSDK.xcframework; path = "ThirdParty/AdGainSDK-current/AdGainSDK.xcframework"; sourceTree = SOURCE_ROOT; };
 		A1CHK000000000000000002 /* DemoIntegrationCheck.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DemoIntegrationCheck.h; sourceTree = "<group>"; };
 		A1CHK000000000000000003 /* DemoIntegrationCheck.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DemoIntegrationCheck.m; sourceTree = "<group>"; };
@@ -55,6 +54,8 @@
 		A1SWIFT0000000000000002 /* Dummy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dummy.swift; sourceTree = "<group>"; };
 		B10000000000000000000000 /* TDAdsSDKDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TDAdsSDKDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B10000000000000000000001 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		B1SCENE00000000000001 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		B1SCENE00000000000002 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
 		B10000000000000000000002 /* MainViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MainViewController.m; sourceTree = "<group>"; };
 		B10000000000000000000004 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
 		B10000000000000000000005 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
@@ -109,6 +110,8 @@
 			children = (
 				B10000000000000000000005 /* AppDelegate.h */,
 				B10000000000000000000001 /* AppDelegate.m */,
+				B1SCENE00000000000002 /* SceneDelegate.h */,
+				B1SCENE00000000000001 /* SceneDelegate.m */,
 				B10000000000000000000006 /* MainViewController.h */,
 				1E7DE2221A0B9448361AC3D9 /* AdConfig.h */,
 				A1CHK000000000000000002 /* DemoIntegrationCheck.h */,
@@ -131,7 +134,6 @@
 			isa = PBXGroup;
 			children = (
 				A1ADGAINXCFW0000000001 /* AdGainSDK.xcframework */,
-				A1ADGAINBUNDLE00000002 /* AdGainSDK.bundle */,
 				A1JINDAIFW000000000001 /* JinDaiSDK.framework */,
 				A1JINDAIBUNDLE00000002 /* JinDaiSDK.bundle */,
 				B10000000000000000000020 /* UIKit.framework */,
@@ -205,7 +207,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1ADGAINBUNDLE00000001 /* AdGainSDK.bundle in Resources */,
 				A1JINDAIBUNDLE00000001 /* JinDaiSDK.bundle in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -261,6 +262,7 @@
 			files = (
 				D2C98752A077887315F69D47 /* DemoPrivacy.m in Sources */,
 				A10000000000000000000001 /* AppDelegate.m in Sources */,
+				A1SCENE00000000000001 /* SceneDelegate.m in Sources */,
 				A10000000000000000000002 /* MainViewController.m in Sources */,
 				A1CHK000000000000000001 /* DemoIntegrationCheck.m in Sources */,
 				A1SWIFT0000000000000001 /* Dummy.swift in Sources */,
@@ -284,7 +286,7 @@
 				ENABLE_TESTABILITY = YES;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_OPTIMIZATION_LEVEL = 0;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 			};
@@ -298,7 +300,7 @@
 				CLANG_ENABLE_OBJC_ARC = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				SDKROOT = iphoneos;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -323,7 +325,7 @@
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = TDAdsSDKDemo/TDAdsSDKDemo/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					/usr/lib/swift,
@@ -371,7 +373,7 @@
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = TDAdsSDKDemo/TDAdsSDKDemo/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					/usr/lib/swift,

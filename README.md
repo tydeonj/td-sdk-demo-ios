@@ -4,7 +4,7 @@
 文档仓库：https://github.com/tydeonj/td-sdk-docs  
 Android Demo：https://github.com/tydeonj/td-sdk-demo-android  
 
-正式工程走 CocoaPods Trunk：`pod 'TDAdsSDK', '1.1.2.14'`（二进制在 Gitee）。本 Demo 核心为 `1.1.2.14`，京东桥为 `1.1.2.15`，AdGain 桥为 `1.1.2.18`，LiteMob 桥为 `1.1.2.18`，LiteMob 官方库为 `LitemobAd` `1.8.8`。三步速查：[接入指南.md](接入指南.md)
+聚合从 Gitee tag `core-1.1.2.15` 安装。本 Demo 核心为 `1.1.2.15`，京东桥为 `1.1.2.15`，AdGain 桥为 `1.1.2.18`，LiteMob 桥为 `1.1.2.18`，LiteMob 官方库为 `LitemobAd` `1.8.8`。三步速查：[接入指南.md](接入指南.md)
 
 ```bash
 pod install
